@@ -21,8 +21,9 @@ cd build
 cmake ..
 make -j2
 checkinstall
-...
-sudo dpkg -i package_name.deb
+```
+```
+sudo dpkg -i _package_name_.deb
 ```
 
 
@@ -39,7 +40,8 @@ cd Vangers
 
 ```
 git checkout hd
-
+```
+```
 mkdir build
 cd build
 cmake .. 
