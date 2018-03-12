@@ -56,7 +56,7 @@ make -j2
 
 Запуск: 
 
-перво-навперво нужно достать ресурсы, например, из steam: 
+перво-наперво нужно достать ресурсы, например, из steam: 
 ```
 cp -r ~/.steam/steam/SteamApps/common/Vangers/data ~/safe_place
 ```
