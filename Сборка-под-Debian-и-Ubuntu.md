@@ -65,6 +65,15 @@ cp -r ~/.steam/steam/SteamApps/common/Vangers/data ~/safe_place
 
 Собранный бинарник из `.../Vangers/build/src` тоже помещаем в `~/safe_place`
 
-Запускам
+Запускаем
+```
+cd ~/safe_place
+./vangers
+```
+
+HD запускаем с ключами разрешения:
+```
+./vangers --screen-width 1280 --screen-height 720
+``` 
 
 PROFIT (или нет).
