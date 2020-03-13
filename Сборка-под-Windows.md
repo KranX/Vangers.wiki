@@ -17,7 +17,7 @@
 
 ### Установка Clunk
 * В корневой директории Vangers из cmd или powershell запустить следующие команды:
-  * `git clone --depth 1 https://github.com/stalkerg/clunk.git /tmp/clunk`
+  * `git clone --depth 1 https://github.com/stalkerg/clunk.git tmp/clunk`
 * снова открыть mingw(64/32).exe
 * с помощью команд "cd ..." перейти в репозиторий clunk и прогнать следующие команды:
   * `cmake -G "MSYS Makefiles" -DCMAKE_INSTALL_PREFIX=/mingw64 .` или `cmake -G "MSYS Makefiles" -DCMAKE_INSTALL_PREFIX=/mingw32 .`
@@ -33,4 +33,4 @@
 ### Запуск игры
 * из приобретенной игры копируем содержимое папки `data` в папку `data` репозитория Вангеров
 * открываем cmd или powershell в папке data
-* запускаем игру командой `../src/build/vangers`
+* запускаем игру командой `../build/src/vangers`
