@@ -3,7 +3,7 @@
 
 Зависмости (?уточнить):
 ```
-sudo apt-get install libsdl2-2.0-0 libsdl2-dev libsdl2-net-2.0-0 libsdl2-net-dev libsdl2-image-2.0-0 libsdl2-image-dev libvorbis0a libvorbis-dev ffmpeg libavcodec-dev libavformat-dev libavutil-dev zlib1g zlib1g-dev git checkinstall
+sudo apt-get install libsdl2-2.0-0 libsdl2-dev libsdl2-net-2.0-0 libsdl2-net-dev libsdl2-image-2.0-0 libsdl2-image-dev libvorbis0a libvorbis-dev ffmpeg libavcodec-dev libavformat-dev libavutil-dev zlib1g zlib1g-dev git
 ```
 
 
@@ -20,12 +20,8 @@ mkdir build
 cd build
 cmake ..
 make -j2
-checkinstall
+[sudo] make install
 ```
-```
-sudo dpkg -i _package_name_.deb
-```
-
 
 ***
 
