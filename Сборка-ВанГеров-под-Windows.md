@@ -46,6 +46,7 @@ cp -r data/* vangers/bin/
 cd Vangers/build
 cmake -DCMAKE_BUILD_TYPE=Debug -G Ninja .. -DBINARY_SCRIPT=OFF
 ninja
+cd ..
 cp build/src/vangers.exe vangers/bin/
 cp build/server/vangers_server.exe vangers/bin/
 cp -r data/* vangers/bin/
