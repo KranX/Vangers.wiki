@@ -44,9 +44,11 @@ cp -r data/* vangers/bin/
 
 ## Отладка через VS code
 В MinGW32 устанавливаете: 
+
 `pacman -S mingw-w64-i686-gdb`
 
 Открываете папку репозитория в VS Code
+
 Создаете в .vscode файл launch.json с содержанием:
 
 ```
