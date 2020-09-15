@@ -1,4 +1,4 @@
-Устанавливайте MSYS2 и запускаете mingw32
+Устанавливайте MSYS2 и запускаете mingw32. Результаты компиляции будут в папке vangers/bin.
 
 ```
 pacman --noconfirm -S mingw-w64-i686-ninja mingw-w64-i686-gcc mingw-w64-i686-SDL2 mingw-w64-i686-SDL2_net mingw-w64-i686-cmake mingw-w64-i686-libogg mingw-w64-i686-libvorbis mingw-w64-i686-nasm mingw-w64-i686-yasm mingw-w64-i686-make
