@@ -46,3 +46,35 @@ cp -r data/* vangers/bin/
 В MinGW32 устанавливаете: 
 `pacman -S mingw-w64-i686-gdb`
 Открываете папку репозитория в VS Code
+Создаете в .vscode файл launch.json с содержанием:
+
+```
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "(gdb) Запустить",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/vangers/bin/vangers.exe",
+            "args": ["-russian"],
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}/vangers/bin",
+            "environment": [],
+            "externalConsole": false,
+            "MIMode": "gdb",
+            "miDebuggerPath": "C:\\msys32\\mingw32\\bin\\gdb.exe",
+            "setupCommands": [
+                {
+                    "description": "Включить автоматическое форматирование для gdb",
+                    "text": "-enable-pretty-printing",
+                    "ignoreFailures": true
+                }
+            ]
+        }
+    ]
+}
+```
