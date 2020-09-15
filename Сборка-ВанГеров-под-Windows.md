@@ -39,7 +39,7 @@ cp /mingw32/bin/libwinpthread-1.dll vangers/bin/
 cp clunk/build/libclunk.dll vangers/bin/
 cp build/src/vangers.exe vangers/bin/
 cp build/server/vangers_server.exe vangers/bin/
-cp -r data vangers/bin/
+cp -r data/* vangers/bin/
 ```
 
 ## Отладка через VS code
