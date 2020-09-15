@@ -1,4 +1,4 @@
-## Компиляция
+## Подготовка и компиляция 
 
 Устанавливайте MSYS2 и запускаете mingw32. Результаты компиляции будут в папке vangers/bin.
 
@@ -37,6 +37,16 @@ cp /mingw32/bin/libgcc_s_seh-1.dll vangers/bin/
 cp /mingw32/bin/libstdc++-6.dll vangers/bin/
 cp /mingw32/bin/libwinpthread-1.dll vangers/bin/
 cp clunk/build/libclunk.dll vangers/bin/
+cp build/src/vangers.exe vangers/bin/
+cp build/server/vangers_server.exe vangers/bin/
+cp -r data/* vangers/bin/
+```
+
+## Только компиляция
+```
+cd build
+cmake -DCMAKE_BUILD_TYPE=Debug -G Ninja .. -DBINARY_SCRIPT=OFF
+ninja
 cp build/src/vangers.exe vangers/bin/
 cp build/server/vangers_server.exe vangers/bin/
 cp -r data/* vangers/bin/
