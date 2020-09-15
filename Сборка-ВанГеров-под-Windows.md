@@ -1,3 +1,5 @@
+## Компиляция
+
 Устанавливайте MSYS2 и запускаете mingw32. Результаты компиляции будут в папке vangers/bin.
 
 ```
@@ -17,7 +19,7 @@ mingw32-make install
 cd ..
 mkdir build
 cd build
-cmake -G Ninja ..
+cmake -DCMAKE_BUILD_TYPE=Debug -G Ninja .. -DBINARY_SCRIPT=OFF
 ninja
 cd ..
 mkdir -p vangers/bin
@@ -37,4 +39,9 @@ cp /mingw32/bin/libwinpthread-1.dll vangers/bin/
 cp clunk/build/libclunk.dll vangers/bin/
 cp build/src/vangers.exe vangers/bin/
 cp build/server/vangers_server.exe vangers/bin/
+cp -r data vangers/bin/
 ```
+
+## Отладка через VS code
+В MinGW32 устанавливаете: 
+Открываете папку репозитория в VS Code
