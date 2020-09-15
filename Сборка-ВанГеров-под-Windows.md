@@ -43,7 +43,7 @@ cp -r data/* vangers/bin/
 
 ## Только компиляция
 ```
-cd build
+cd Vangers/build
 cmake -DCMAKE_BUILD_TYPE=Debug -G Ninja .. -DBINARY_SCRIPT=OFF
 ninja
 cp build/src/vangers.exe vangers/bin/
