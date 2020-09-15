@@ -1,0 +1,41 @@
+Устанавливайте MSYS2 и запускаете mingw32
+
+```pacman --noconfirm -S mingw-w64-i686-ninja mingw-w64-i686-gcc mingw-w64-i686-SDL2 mingw-w64-i686-SDL2_net mingw-w64-i686-cmake mingw-w64-i686-libogg mingw-w64-i686-libvorbis mingw-w64-i686-nasm mingw-w64-i686-yasm mingw-w64-i686-make
+git clone --depth 1 https://github.com/stalkerg/clunk.git clunk
+mkdir clunk/build
+cd clunk/build
+cmake -DCMAKE_INSTALL_PREFIX=/mingw32 -G Ninja ..
+ninja
+ninja install
+cd ../..
+git clone --depth 1 --branch n4.2.2 https://git.ffmpeg.org/ffmpeg.git ffmpeg
+cd ffmpeg
+./configure --enable-shared --prefix=/mingw32 --disable-everything --enable-swscale --enable-zlib --enable-demuxer=avi,rawvideo --enable-decoder=png,rawvideo --enable-parser=png --enable-protocol=file --disable-d3d11va --disable-dxva2 --disable-doc --disable-ffplay --disable-ffprobe --disable-ffmpeg --disable-static --disable-bzlib --disable-libopenjpeg --disable-iconv
+mingw32-make -j4
+mingw32-make install
+cd ..
+mkdir build
+cd build
+cmake -G Ninja ..
+ninja
+cd ..
+mkdir -p vangers/bin
+cp /mingw32/bin/SDL2.dll vangers/bin/
+cp /mingw32/bin/SDL2_net.dll vangers/bin/
+cp /mingw32/bin/avcodec-58.dll vangers/bin/
+cp /mingw32/bin/avformat-58.dll vangers/bin/
+cp /mingw32/bin/avutil-56.dll vangers/bin/
+cp /mingw32/bin/libogg-0.dll vangers/bin/
+cp /mingw32/bin/libvorbis-0.dll vangers/bin/
+cp /mingw32/bin/libvorbisfile-3.dll vangers/bin/
+cp /mingw32/bin/zlib1.dll vangers/bin/
+cp /mingw32/bin/libgcc_s_dw2-1.dll vangers/bin/
+cp /mingw32/bin/libgcc_s_seh-1.dll vangers/bin/
+cp /mingw32/bin/libstdc++-6.dll vangers/bin/
+cp /mingw32/bin/libwinpthread-1.dll vangers/bin/
+cp clunk/build/libclunk.dll vangers/bin/
+cp build/src/vangers.exe vangers/bin/
+strip vangers/bin/vangers.exe
+cp build/server/vangers_server.exe vangers/bin/
+strip vangers/bin/vangers_server.exe
+```
