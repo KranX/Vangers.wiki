@@ -35,7 +35,5 @@ cp /mingw32/bin/libstdc++-6.dll vangers/bin/
 cp /mingw32/bin/libwinpthread-1.dll vangers/bin/
 cp clunk/build/libclunk.dll vangers/bin/
 cp build/src/vangers.exe vangers/bin/
-strip vangers/bin/vangers.exe
 cp build/server/vangers_server.exe vangers/bin/
-strip vangers/bin/vangers_server.exe
 ```
