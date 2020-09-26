@@ -41,7 +41,10 @@ cp clunk/build/libclunk.dll vangers/bin/
 cp build/src/vangers.exe vangers/bin/
 cp build/server/vangers_server.exe vangers/bin/
 cp -r data/* vangers/bin/
+
 ```
+
+Далее в папку Vangers/vangers/bin скопировать данные из игры (содержимое папки data из Steam).
 
 ## Только компиляция
 ```
