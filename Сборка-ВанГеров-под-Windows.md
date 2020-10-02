@@ -1,6 +1,8 @@
 ## Подготовка и компиляция 
 Устанавливайте MSYS2 и запускаете mingw32. Результаты компиляции будут в папке Vangers/vangers/bin.
 
+ВАЖНО. Ваш компьютер должен иметь название на латинице. Не ВАСЯ-ПК, а VASYA-PC.
+
 ```
 pacman --noconfirm -S mingw-w64-i686-ninja mingw-w64-i686-gcc mingw-w64-i686-SDL2 mingw-w64-i686-SDL2_net mingw-w64-i686-cmake mingw-w64-i686-libogg mingw-w64-i686-libvorbis mingw-w64-i686-nasm mingw-w64-i686-yasm mingw-w64-i686-make mingw-w64-i686-diffutils
 git clone https://github.com/KranX/Vangers
@@ -34,7 +36,6 @@ cp /mingw32/bin/libvorbis-0.dll vangers/bin/
 cp /mingw32/bin/libvorbisfile-3.dll vangers/bin/
 cp /mingw32/bin/zlib1.dll vangers/bin/
 cp /mingw32/bin/libgcc_s_dw2-1.dll vangers/bin/
-cp /mingw32/bin/libgcc_s_seh-1.dll vangers/bin/
 cp /mingw32/bin/libstdc++-6.dll vangers/bin/
 cp /mingw32/bin/libwinpthread-1.dll vangers/bin/
 cp clunk/build/libclunk.dll vangers/bin/
