@@ -1,54 +1,23 @@
 Сборка Вангеров под Debian/Ubuntu.
 
+Зависмости:
 
-Зависмости (?уточнить):
 ```
-sudo apt-get install libsdl2-2.0-0 libsdl2-dev libsdl2-net-2.0-0 libsdl2-net-dev libsdl2-image-2.0-0 libsdl2-image-dev libvorbis0a libvorbis-dev ffmpeg libavcodec-dev libavformat-dev libavutil-dev zlib1g zlib1g-dev git
+sudo apt-get install cmake libsdl2-dev libsdl2-net-dev libogg-dev libvorbis-dev libavcodec-dev libavformat-dev libavutil-dev git
 ```
-
-
-***
-
-
 
 Сборка clunk:
-
 ```
 git clone https://github.com/stalkerg/clunk
-cd clunk
-mkdir build
-cd build
-cmake ..
-make -j2
-[sudo] make install
+cmake -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_C_COMPILER=/usr/bin/gcc-9 -DCMAKE_CXX_COMPILER=/usr/bin/g++-9 . && make && sudo make install
 ```
 
-***
-
 Сборка, собственно, игры:
-
 ``` 
 git clone https://github.com/KranX/Vangers.git
 cd Vangers 
+mkdir build && cd build && cmake -DCMAKE_C_COMPILER=/usr/bin/gcc-9 -DCMAKE_CXX_COMPILER=/usr/bin/g++-9 -DBINARY_SCRIPT=OFF ..
 ```
-
-Выбираем нужную ветку, например **hd** или **master**: 
-
-```
-git checkout hd
-```
-```
-mkdir build
-cd build
-cmake .. 
-```
-(из **hd** собираем с флагом: ```cmake .. -DBINARY_SCRIPT=OFF```)
-```
-make -j2
-```
-
-***
-
 
 Запуск: 
 
@@ -66,10 +35,3 @@ cp -r ~/.steam/steam/SteamApps/common/Vangers/data ~/safe_place
 cd ~/safe_place
 ./vangers
 ```
-
-HD запускаем с ключами разрешения:
-```
-./vangers --screen-width 1280 --screen-height 720
-``` 
-
-PROFIT (или нет).
