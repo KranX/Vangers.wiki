@@ -17,6 +17,7 @@ cmake -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_C_COMPILER=/usr/bin/gcc-9 -DCMAKE_CXX_
 git clone https://github.com/KranX/Vangers.git
 cd Vangers 
 mkdir build && cd build && cmake -DCMAKE_C_COMPILER=/usr/bin/gcc-9 -DCMAKE_CXX_COMPILER=/usr/bin/g++-9 -DBINARY_SCRIPT=OFF ..
+make
 ```
 
 Запуск: 
