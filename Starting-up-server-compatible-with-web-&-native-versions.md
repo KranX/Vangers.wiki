@@ -22,7 +22,7 @@ Websockify is a python program that can turn default vangers_server to a web soc
 
 ## Running server
 First, you need to run `./vangers_server`. It will start a server with a default config which native clients can use. By default it will start on `2197` port.
-Next, you need to start websockify with certificates and correct port mapping. For example, if our domain is `van.net` then command will be:
+Next, you need to start websockify with certificate and correct port mapping. For example, if our domain is `van.net` then command will be:
 ```
 websockify --cert vang.net.cer --key van.net.key van.net:2198 van.net:2197
 ```
