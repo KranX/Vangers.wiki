@@ -1,7 +1,7 @@
 # Prerequisite
 * You should build Vangers server (see below)
 * You should install websockify 
-* You should have certificates for your domain (cer & key files). Web version could connect only by secure `wss://` protocol
+* You should have certificate for your domain (cer & key files). Web version could connect only by secure `wss://` protocol
 
 ## Building Vangers server
 
@@ -26,7 +26,7 @@ Next, you need to start websockify with certificates and correct port mapping. F
 ```
 websockify --cert vangers.net.cer --key vangers.net.key vangers.net:2198 vangers.net:2197
 ```
-Where `vangers.net.cer` and `vangers.net.key` are certificates that are used for https connections on `vangers.net`.
+Where `vangers.net.cer` and `vangers.net.key` are certificate files that are used for https connections on `vangers.net`.
 Take attention that you should open ports 2197 and 2198, to allow native and web clients to connect. For web version **you must** use a port that is bigger on 1, e.g. if your native port is 2197 then web port must be 2198, if your native port is 3030 then web port must be 3031 and so on.
 These two programs should be work together all time.
 
