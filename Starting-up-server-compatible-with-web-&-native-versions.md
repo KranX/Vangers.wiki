@@ -1,11 +1,17 @@
-# Prerequisite
+# Docker
+
+You can use docker [image](https://hub.docker.com/r/caiiiycuk/vangers-server) to host vangers server.
+
+#  Building from sources
+
+## Prerequisite
 * You should build Vangers server (see below)
 * You should install websockify 
 * You should have certificate for your domain (cer & key files). Web version could connect only by secure `wss://` protocol
 
 ## Building Vangers server
 
-It’s straightforward, it can be builded with game it self:
+It’s straightforward, it can be built with game it self:
 ```
 git checkout https://github.com/KranX/Vangers
 cd Vangers
