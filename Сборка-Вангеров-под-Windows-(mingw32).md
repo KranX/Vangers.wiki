@@ -1,9 +1,10 @@
-## Подготовка и компиляция 
-Устанавливайте [MSYS2](https://www.msys2.org/) и запускаете mingw32. Результаты компиляции будут в папке Vangers/vangers/bin.
+## Подготовка и компиляция
+
+Устанавливаете [MSYS2](https://www.msys2.org/) и запускаете mingw32. Результаты компиляции будут в каталоге `Vangers/vangers/bin`.
 
 ВАЖНО. Ваш компьютер должен иметь название на латинице. Не ВАСЯ-ПК, а VASYA-PC.
 
-```
+```bash
 pacman --noconfirm -S mingw-w64-i686-ninja mingw-w64-i686-gcc mingw-w64-i686-SDL2 mingw-w64-i686-SDL2_net mingw-w64-i686-cmake mingw-w64-i686-libogg mingw-w64-i686-libvorbis mingw-w64-i686-nasm mingw-w64-i686-yasm mingw-w64-i686-make mingw-w64-i686-diffutils
 git clone https://github.com/KranX/Vangers
 cd Vangers
@@ -42,13 +43,13 @@ cp clunk/build/libclunk.dll vangers/bin/
 cp build/src/vangers.exe vangers/bin/
 cp build/server/vangers_server.exe vangers/bin/
 cp -r data/* vangers/bin/
-
 ```
 
-Далее в папку Vangers/vangers/bin скопировать данные из игры (содержимое папки data из Steam).
+Далее в каталог `Vangers/vangers/bin` скопируйте данные из игры (содержимое каталога `data` из Steam).
 
 ## Только компиляция
-```
+
+```bash
 cd Vangers/build
 cmake -DCMAKE_BUILD_TYPE=Debug -G Ninja .. -DBINARY_SCRIPT=OFF
 ninja
@@ -58,20 +59,19 @@ cp build/server/vangers_server.exe vangers/bin/
 cp -r data/* vangers/bin/
 ```
 
-## Отладка через VS code
-В MinGW32 устанавливаете: 
+## Отладка через Visual Studio Code
 
-`pacman -S mingw-w64-i686-gdb`
+* Устанавливаете MinGW32:
 
-Открываете папку репозитория в VS Code
-
-Создаете в .vscode файл launch.json с содержанием:
-
+```bash
+pacman -S mingw-w64-i686-gdb
 ```
+
+* Открываете каталог репозитория в VS Code;
+* Создаете в `.vscode` файл `launch.json` со следующим содержанием:
+
+```json
 {
-    // Use IntelliSense to learn about possible attributes.
-    // Hover to view descriptions of existing attributes.
-    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
     "version": "0.2.0",
     "configurations": [
         {
