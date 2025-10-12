@@ -1,3 +1,5 @@
+## Setup
+
 Shell requirements:
 ```nix
   nativeBuildInputs = [
@@ -27,6 +29,8 @@ make install
 cd ..
 export CLUNK_ROOT=`pwd`/install
 ```
+
+## Build
 
 Continue with the game:
 ```bash
